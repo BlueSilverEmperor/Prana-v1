@@ -1,5 +1,9 @@
 # Project Vero (Prana-v1): Zero-Trust On-Chain Guard Architecture
 
+## Live Deployment
+
+- **Deployed App:** [https://prana-v1-tau.vercel.app](https://prana-v1-tau.vercel.app)
+
 > **The Big Hack 2.0** | Track 02: Cybersecurity & Blockchain | Problem B1: "Know What You're Signing"  
 > **Team WolverX**
 
